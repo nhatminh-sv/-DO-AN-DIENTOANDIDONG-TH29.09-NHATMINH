@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F5F5">
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:padding="8dp">
+        <!-- ================= ITEM 1 ================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/item_bg">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/coffe_bacxiu"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bạc xỉu"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="39.000đ"
+                android:textColor="#E53935"/>
+
+            <Button
+                android:id="@+id/btnBacXiu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MUA"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_ripple"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+        <!-- ================= ITEM 2 ================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/item_bg">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/coffe_tradao"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trà Đào"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="39.000đ"
+                android:textColor="#E53935"/>
+
+
+            <Button
+                android:id="@+id/btnTraDao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MUA"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_ripple"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+        <!-- ================= ITEM 3 ================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/item_bg">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/coffe_tralohoi"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trà Lô Hội"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="39.000đ"
+                android:textColor="#E53935"/>
+
+            <Button
+                android:id="@+id/btnTraLoHoi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MUA"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_ripple"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+        <!-- ================= ITEM 4 ================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/item_bg">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/coffe_machiato"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Machiato"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="50.000đ"
+                android:textColor="#E53935"/>
+
+            <Button
+                android:id="@+id/btnMachiato"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MUA"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_ripple"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+        <!-- ================= ITEM 5 ================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/item_bg">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/coffe_cacao"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cacao"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="45.000đ"
+                android:textColor="#E53935"/>
+
+            <Button
+                android:id="@+id/btnCacao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MUA"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_ripple"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+        <!-- ================= ITEM 6 ================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/item_bg">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/coffe_matchadaxay"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Matcha Đá Xay"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="50.000đ"
+                android:textColor="#E53935"/>
+
+            <Button
+                android:id="@+id/btnMatcha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MUA"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_ripple"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+        <!-- ================= ITEM 7 ================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/item_bg">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/coffe_thantre"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Than Tre"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="45.000đ"
+                android:textColor="#E53935"/>
+
+            <Button
+                android:id="@+id/btnThanTre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MUA"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_ripple"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+        <!-- ================= ITEM 8 ================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/item_bg">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/coffe_travai"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trà Vải"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="39.000đ"
+                android:textColor="#E53935"/>
+
+            <Button
+                android:id="@+id/btnTraVai"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MUA"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_ripple"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+
+    </GridLayout>
+
+</ScrollView>
